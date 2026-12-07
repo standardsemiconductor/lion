@@ -27,12 +27,12 @@ library
   hs-source-dirs:   lib
   default-language: Haskell2010
   build-depends:
-    base           >= 4.13  && < 4.21,
+    base           >= 4.13  && < 4.22,
     generic-monoid >= 0.1   && < 0.2,
     mtl            >= 2.2   && < 2.4,
     lens           >= 4.19  && < 5.4,
     ice40-prim     >= 0.3   && < 0.3.1.5,
-    clash-prelude  >= 1.2.5 && < 1.9,
+    clash-prelude  >= 1.2.5 && < 1.11,
     ghc-typelits-natnormalise,
     ghc-typelits-extra,
     ghc-typelits-knownnat
